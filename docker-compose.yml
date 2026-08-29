@@ -1,0 +1,12 @@
+services:
+  podcast-downloader:
+    build: .
+    env_file:
+      - .env
+    volumes:
+      # ファイル単体ではなくディレクトリ単位でマウントする。
+      # ファイル単体マウントだと、エディタ等のアトミック保存（一時ファイル書き込み→rename）で
+      # ホスト側の inode が入れ替わった際にコンテナ側の参照が外れ、
+      # コンテナを再起動するまで podcasts.txt の変更が反映されなくなるため。
+      - ./config:/app/config:ro
+    restart: unless-stopped

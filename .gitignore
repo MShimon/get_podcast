@@ -1,0 +1,12 @@
+# 機密情報・実行環境依存パラメータ
+.env
+
+# 個人の購読番組情報（テンプレートは config/podcasts.txt.example を参照）
+config/podcasts.txt
+
+# ローカル作業メモ（進捗管理）
+progress.md
+
+# Python
+__pycache__/
+*.pyc

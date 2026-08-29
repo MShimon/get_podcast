@@ -1,0 +1,8 @@
+# 差分取得モードで監視するPodcastのURLリスト
+# - 各行に Apple Podcast の URL を1つ記載する
+# - # で始まる行はコメントとして無視される
+# - 行末の # 以降もコメントとして扱われる
+
+https://podcasts.apple.com/jp/podcast/xxx/id1234567890  # 番組名メモ
+
+# https://podcasts.apple.com/jp/podcast/yyy/id9999999999  # 一時停止中の番組
